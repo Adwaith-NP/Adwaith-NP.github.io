@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adwaith NP | Cybersecurity Specialist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for icons if needed, using SVG mostly -->
+</head>
+
+<body>
+    <canvas id="matrix-canvas"></canvas>
+
+    <div class="overlay"></div>
+
+    <nav>
+        <div class="logo">&lt;Adwaith /&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-btn" data-text="ABOUT">ABOUT</a></li>
+            <li><a href="#skills" class="nav-btn" data-text="SKILLS">SKILLS</a></li>
+            <li><a href="#projects" class="nav-btn" data-text="PROJECTS">PROJECTS</a></li>
+            <li><a href="#contact" class="nav-btn" data-text="CONTACT">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <p class="terminal-text">> _init_sequence_started...</p>
+                <h1 class="glitch" data-text="Adwaith NP">Adwaith NP</h1>
+                <div class="typing-container">
+                    <span class="prompt">$</span>
+                    <span id="typing-text"></span><span class="cursor">|</span>
+                </div>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn primary">Establish Connection</a>
+                    <a href="#projects" class="btn secondary">View Mission Logs</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL TO DECRYPT</span>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <section id="about" class="hidden">
+            <div class="container row">
+                <div class="content inverted-box">
+                    <h2 class="section-title">01. // WHO_AM_I</h2>
+                    <p class="console-output">
+                        Postgraduate Cybersecurity student specialized in <span class="highlight">SOC operations</span>,
+                        <span class="highlight">threat detection</span>, and <span class="highlight">incident
+                            analysis</span>.
+                        Combines a strong software development background (Python, Django, Go) with practical network
+                        security expertise.
+                    </p>
+                    <p class="console-output">
+                        Actively training on <span class="highlight">Hack The Box</span> and building security
+                        automation tools.
+                        Dedicated continuous learner seeking to leverage skills in a challenging security role.
+                    </p>
+                </div>
+                <div class="visual">
+                    <div class="profile-frame">
+                        <div class="scanner-line"></div>
+                        <!-- Placeholder for user image or abstract cyber graphic -->
+                        <div class="placeholder-graphic">
+                            <svg viewBox="0 0 24 24" fill="none" class="cyber-icon">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="hidden">
+            <div class="container">
+                <h2 class="section-title">02. // SKILL_DATABASE</h2>
+                <div class="skills-grid">
+                    <!-- Security -->
+                    <div class="skill-card">
+                        <div class="card-header">
+                            <span class="icon">🛡️</span>
+                            <h3>Cybersecurity</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="bar-container">
+                                <label>SOC Operations</label>
+                                <div class="progress">
+                                    <div class="fill" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="bar-container">
+                                <label>Threat Detection</label>
+                                <div class="progress">
+                                    <div class="fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="bar-container">
+                                <label>Network Security</label>
+                                <div class="progress">
+                                    <div class="fill" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="bar-container">
+                                <label>Linux Security</label>
+                                <div class="progress">
+                                    <div class="fill" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Programming -->
+                    <div class="skill-card">
+                        <div class="card-header">
+                            <span class="icon">💻</span>
+                            <h3>Code_Injection</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="bar-container">
+                                <label>Python (Adv)</label>
+                                <div class="progress">
+                                    <div class="fill" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="bar-container">
+                                <label>Django</label>
+                                <div class="progress">
+                                    <div class="fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="bar-container">
+                                <label>Go (Golang)</label>
+                                <div class="progress">
+                                    <div class="fill" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-card">
+                        <div class="card-header">
+                            <span class="icon">🔧</span>
+                            <h3>Arsenal</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="tags">
+                                <span class="tag">Kali Linux</span>
+                                <span class="tag">Wireshark</span>
+                                <span class="tag">Git</span>
+                                <span class="tag">Hack The Box</span>
+                                <span class="tag">Burp Suite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="hidden">
+            <div class="container">
+                <h2 class="section-title">03. // MISSION_LOGS</h2>
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="folder-icon">📂</span>
+                            <h3>Evil-Twin Simulation</h3>
+                        </div>
+                        <div class="project-desc">
+                            <p>Python-based attack simulation tool demonstrating rogue access point exploitation on
+                                unsecured Wi-Fi connections.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span>Python</span><span>Wi-Fi</span><span>Linux</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">ACCESS_CODE</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="folder-icon">📂</span>
+                            <h3>Captive Portal</h3>
+                        </div>
+                        <div class="project-desc">
+                            <p>Network security tool enforcing authentication gating and traffic redirection (iptables).
+                                Simulates enterprise NAC systems.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span>Python</span><span>Networking</span><span>iptables</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">ACCESS_CODE</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="folder-icon">📂</span>
+                            <h3>Zender</h3>
+                        </div>
+                        <div class="project-desc">
+                            <p>Peer-to-Peer relational file sharing system focusing on decentralized data transfer
+                                efficiency.</p>
+                            <p class="subtitle">BCA Final Year Project</p>
+                        </div>
+                        <div class="project-tech">
+                            <span>P2P</span><span>Networking</span><span>Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">ACCESS_CODE</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="hidden">
+            <div class="container">
+                <h2 class="section-title">04. // DATA_TRAIL</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2026 - 2027</div>
+                        <div class="timeline-content">
+                            <h3>MSc Applied Cybersecurity</h3>
+                            <p>University of Wollongong in Dubai (UOWD)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - 2025</div>
+                        <div class="timeline-content">
+                            <h3>Bachelor of Computer Applications</h3>
+                            <p>Bangalore University, India</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Certifications</div>
+                        <div class="timeline-content">
+                            <p>Django Masterclass</p>
+                            <p>Techizen 2023/2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="hidden">
+            <div class="container text-center">
+                <h2 class="section-title">05. // ESTABLISH_UPLINK</h2>
+                <p class="contact-sub">Available for secure coding & SOC Analysis roles.</p>
+                <div class="contact-methods">
+                    <a href="mailto:adwaith.enquiries@gmail.com" class="contact-card">
+                        <span class="icon">📧</span>
+                        <span class="label">Email</span>
+                        <span class="value">adwaith.enquiries@gmail.com</span>
+                    </a>
+                    <a href="tel:+971566075682" class="contact-card">
+                        <span class="icon">📱</span>
+                        <span class="label">Phone</span>
+                        <span class="value">+971 566075682</span>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/Adwaith-NP" target="_blank">GITHUB</a>
+                    <a href="https://linkedin.com/in/adwaith-np" target="_blank">LINKEDIN</a>
+                </div>
+                <footer>
+                    <p>SYSTEM_STATUS: ONLINE | &copy; 2026 ADWAITH_NP</p>
+                </footer>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
